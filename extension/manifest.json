@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "26Fit | NPS Agent",
+  "version": "0.1.0",
+  "description": "Rascunhos assistidos para WeHelp.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "optional_host_permissions": [
+    "https://*.vercel.app/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
